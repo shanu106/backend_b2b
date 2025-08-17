@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello UNKNOWN USER! How can I assist you today with information from Byte to Brain?\n"
+    }
+]
